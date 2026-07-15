@@ -1,4 +1,12 @@
 # 🌊 Rising Waters – AI-Powered Flood Prediction and Disaster Management System
+---
+
+## 🎥 Project Demo
+
+A complete walkthrough of the project, including the application flow, role-based dashboards, and flood prediction process, is available below.
+
+📹 **Watch the Demo:**  
+https://drive.google.com/file/d/1fROB5kagXSmUGIeN2xaihe2xnwZyir58/view?usp=sharing
 
 ## Repository Structure
 
